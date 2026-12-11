@@ -37,7 +37,7 @@ const (
 /*
 	pollDesc contains the polling state for the associated SrtSocket
 	closing: socket is closing, reject all poll operations
-	pollErr: an error occured on the socket, indicates it's not useable anymore. 0 = no error, 1 = error.
+	pollErr: an error occurred on the socket, indicates it's not useable anymore. 0 = no error, 1 = error.
 	unblockRd: is used to unblock the poller when the socket becomes ready for io
 	rdState: polling state for read operations
 	rdDeadline: deadline in NS before poll operation times out, -1 means timedout (needs to be cleared), 0 is without timeout
